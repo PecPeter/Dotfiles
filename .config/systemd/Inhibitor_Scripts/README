@@ -1,0 +1,4 @@
+These files will use systemd-inhibit to prevent the computer from sleeping/turning off when applications are running.
+
+1)	Create symlinks
+		ln -s ./file_name /usr/local/bin/command

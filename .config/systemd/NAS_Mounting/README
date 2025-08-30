@@ -1,0 +1,12 @@
+These files are to be saved in /etc/systemd/system and will mount the NAS data and personal_data drives locally.
+This will mount the NAS folders using NFS and systemd units. No need to alter fstab file.
+Refer to https://wiki.archlinux.org/title/NFS#As_systemd_unit for more information.
+
+1) 	Create directories:
+		/mnt/NAS/data
+		/mnt/NAS/personal_data
+2)	Copy files to:
+		/etc/systemd/system
+3)	Enable and start the automount units only
+	Note: The drives won't be mounted until the mount location folder is accessed. The NAS needs to be turned on
+	before this otherwise it will try to connect and hang for a period of time.

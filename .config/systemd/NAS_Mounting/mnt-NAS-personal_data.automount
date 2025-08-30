@@ -1,0 +1,8 @@
+[Unit]
+Description=Automount Data Share
+
+[Mount]
+Where=/mnt/NAS/personal_data
+
+[Install]
+WantedBy=multi-user.target

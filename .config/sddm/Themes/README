@@ -1,0 +1,5 @@
+These are theme folders. To use a theme, update the settings.conf file to match the folder name.
+These theme folders need to be saved to /usr/share/sddm/themes/
+
+For silent theme, it came from https://github.com/uiriansan/SilentSDDM
+It comes with an install script, but ignore that and just do everything manually instead.

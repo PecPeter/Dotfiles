@@ -1,0 +1,4 @@
+These are the config files for SDDM login manager.
+
+Save the kde_settings.conf in: /etc/sddm.conf.d/
+Note: If not using KDE initially, this will just be settings.conf instead. This may need to be updated for a non-KDE install

@@ -1,0 +1,12 @@
+[Unit]
+Description=Mount Data Share
+
+[Mount]
+What=10.88.111.5:/mnt/user/data
+Where=/mnt/NAS/data
+Options=vers=4
+Type=nfs
+TimeoutSec=10
+
+[Install]
+WantedBy=multi-user.target
